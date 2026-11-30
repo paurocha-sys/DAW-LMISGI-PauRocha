@@ -1,0 +1,90 @@
+/* estils generals */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* capçalera: titol a l'esquerra i menu a la dreta */
+header {
+  width: 100%;
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+}
+
+/* menu horitzontal */
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  margin-left: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* quan passes el ratoli per damunt */
+nav a:hover {
+  color: #27ae60;
+  text-decoration: underline;
+}
+
+/* main (70%) */
+main {
+  width: 70%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* cada article */
+article {
+  background-color: white;
+  border-left: 4px solid #27ae60;
+  box-shadow: 2px 2px 5px #bbbbbb;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+/* aside (28%) */
+aside {
+  width: 28%;
+  background-color: #ecf0f1;
+  padding: 20px;
+  box-sizing: border-box;
+  margin-top: 20px;
+  align-self: flex-start;
+}
+
+aside h2 {
+  color: #1e6b3a;
+}
+
+/* punts de la llista en verd */
+aside li::marker {
+  color: #27ae60;
+}
+
+/* peu de pagina */
+footer {
+  width: 100%;
+  background-color: #2c3e50;
+  color: #cccccc;
+  text-align: center;
+  padding: 15px;
+}

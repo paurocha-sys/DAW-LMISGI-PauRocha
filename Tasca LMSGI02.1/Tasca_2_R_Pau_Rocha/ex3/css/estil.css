@@ -1,0 +1,101 @@
+/* estils generals */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+/* capçalera i menu */
+header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0 0 10px 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  margin-right: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* enllaç de la pagina on som */
+nav a[aria-current="page"] {
+  border-bottom: 3px solid #27ae60;
+}
+
+/* contingut */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  background-color: white;
+  border-left: 4px solid #27ae60;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+/* cita */
+blockquote {
+  background-color: #ecf0f1;
+  padding: 10px 20px;
+  font-style: italic;
+}
+
+/* taula */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #999999;
+  padding: 8px;
+  text-align: left;
+}
+
+thead {
+  background-color: #2c3e50;
+  color: white;
+}
+
+tfoot {
+  background-color: #ecf0f1;
+}
+
+/* imatges i video */
+img, video {
+  max-width: 100%;
+}
+
+figcaption {
+  font-size: 14px;
+}
+
+/* peu de pagina */
+footer {
+  background-color: #2c3e50;
+  color: #cccccc;
+  text-align: center;
+  padding: 15px;
+}
